@@ -1,0 +1,15 @@
+{
+  "name": "Mada",
+  "short_name": "Mada",
+  "description": "Cose da recuperare: film, serie, animazione, fumetti, libri e vinili.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f0e8",
+  "theme_color": "#f3f0e8",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
